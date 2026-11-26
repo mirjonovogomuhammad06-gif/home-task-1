@@ -2,3 +2,39 @@
     margin: 0;
     padding: 0;
 }
+.header{ 
+display: flex;
+align-items: start;
+justify-content: space-between;
+max-width: 1200px;
+margin: auto;
+margin-top: 30px;
+}
+.text{
+    display: flex;
+    gap: 30px;
+}
+.p1{
+    border-bottom: 2px solid rgba(105, 185, 157, 1);
+    color: rgba(105, 185, 157, 1);
+    padding-bottom: 30px;
+}
+.menu{
+    display: none;
+}
+@media (max-width:500px){
+.text{
+    display: none;
+
+}
+.menu{
+    display: block;
+
+}
+header{
+  
+    padding: 0 20px;
+    align-items: center;
+}
+
+}
