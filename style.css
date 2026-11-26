@@ -22,6 +22,37 @@ margin-top: 30px;
 .menu{
     display: none;
 }
+.section1{
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+}
+.left h1{
+    font-size: 36px;
+    color: rgba(15, 36, 29, 1);
+
+}
+.left p{
+    font-size: 18px;
+    color: rgba(118, 118, 118, 1);
+}
+.bt_in_section1{
+    background-color: rgba(105, 185, 157, 1);
+    color: white;
+    font-size: 16px;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 4px;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+}
 @media (max-width:500px){
 .text{
     display: none;
@@ -36,5 +67,15 @@ header{
     padding: 0 20px;
     align-items: center;
 }
-
+.section1{
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 30px;
+}
+.section1 img{
+   width: 500px;
+}
+.bt_in_section1{
+margin-left: 20px;
+}
 }
