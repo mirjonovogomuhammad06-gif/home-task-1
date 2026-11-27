@@ -53,6 +53,20 @@ margin-top: 30px;
     align-items: start;
     gap: 30px;
 }
+.section2{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    gap: 200px;
+    margin-top:200px ;
+}
+.right p{
+    margin-top: 20px;
+}
+
+
 @media (max-width:500px){
 .text{
     display: none;
@@ -78,4 +92,16 @@ header{
 .bt_in_section1{
 margin-left: 20px;
 }
+.section2{
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    padding: 0 20px;
+    margin-top: 50px;
+}
+.section2 img{
+    width: 500px;
+    
+}
+
 }
