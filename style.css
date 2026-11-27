@@ -156,6 +156,28 @@ gap: 10px;
     flex-direction: column;
     gap: 30px;
 }
+.footer{
+    background-color: rgba(105, 185, 157, 1);
+    margin-top: 80px;
+    padding: 50px;
+}
+.box{
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.images{
+    display: flex;
+    gap: 30px;
+}
+.left4{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
 @media (max-width:500px){
 .text{
     display: none;
@@ -223,5 +245,9 @@ margin-left: 20px;
     margin: auto;
     margin-top: 50px;
 }
-
+.box{
+    flex-direction: column;
+    align-items: start;
+    gap: 50px;
+}
 }
